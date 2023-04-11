@@ -1,9 +1,9 @@
-* :mag_right: [Analyseren](https://github.com/Tolga1999/server-side-rendering/wiki/1.-Analyseren)
+* :mag_right: [Analyseren](https://github.com/Tolga1999/the-web-is-for-everyone-interactive-functionality/wiki/1.-Analyseren)
 
-* :clipboard: [Ontwerpen](https://github.com/Tolga1999/server-side-rendering/wiki/2.-Ontwerpen)
+* :clipboard: [Ontwerpen](https://github.com/Tolga1999/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen)
 
-* :wrench: [Bouwen](https://github.com/Tolga1999/server-side-rendering/wiki/3.-Bouwen)
+* :wrench: [Bouwen](https://github.com/Tolga1999/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen)
 
-* :gem: [Integreren](https://github.com/Tolga1999/server-side-rendering/wiki/4.-Integreren)
+* :gem: [Integreren](https://github.com/Tolga1999/the-web-is-for-everyone-interactive-functionality/wiki/4.-Integreren)
 
-* :interrobang: [Testen](https://github.com/Tolga1999/server-side-rendering/wiki/5.-Testen)
+* :interrobang: [Testen](https://github.com/Tolga1999/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen)
